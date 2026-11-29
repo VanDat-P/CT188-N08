@@ -1,14 +1,12 @@
-// Banner: bấm nút trái / phải để đổi ảnh
-
+// banner trang chủ
 var dsAnh = ["banner.png", "banner2.png", "banner3.png"];
 var viTri = 0;
 
-// Đổi ảnh theo vị trí hiện tại
 function doiAnh() {
     document.getElementById("anhBanner").src = "../images/" + dsAnh[viTri];
 }
 
-// Bấm nút phải
+// nút phải
 function tienToi() {
     viTri = viTri + 1;
     if (viTri == dsAnh.length) {
@@ -17,7 +15,7 @@ function tienToi() {
     doiAnh();
 }
 
-// Bấm nút trái
+// nút trái
 function luiLai() {
     viTri = viTri - 1;
     if (viTri < 0) {
@@ -25,4 +23,3 @@ function luiLai() {
     }
     doiAnh();
 }
-

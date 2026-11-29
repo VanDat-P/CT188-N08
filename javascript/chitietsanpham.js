@@ -1,5 +1,3 @@
-
-
 var id = new URLSearchParams(location.search).get("id");
 var sp = layTheoId(id);
 var khung = document.getElementById("chiTiet");
@@ -28,6 +26,11 @@ if (!sp) {
     } else {
         html += "<p class='ct-het-hang'>Tạm hết hàng</p>";
     }
+
+    html += "<div class='ct-lichsu'>";
+    html += "<h3>Giới thiệu công trình</h3>";
+    html += "<p>" + sp.lichSu + "</p>";
+    html += "</div>";
 
     html += "</div>";
 

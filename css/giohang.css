@@ -1,12 +1,10 @@
-
-/* TIÊU ĐỀ */
 .gh-title {
     text-align: center;
     color: #8a5a2e;
     margin: 30px 0;
 }
 
-/* BẢNG GIỎ HÀNG */
+/* bảng */
 .gh-table {
     width: 100%;
     border-collapse: collapse;
@@ -40,7 +38,7 @@
     border-radius: 3px;
 }
 
-/* NÚT TĂNG GIẢM SỐ LƯỢNG */
+/* nút + - */
 .gh-soluong {
     display: flex;
     align-items: center;
@@ -62,7 +60,6 @@
     background: #dfb58e;
 }
 
-/* NÚT XÓA */
 .btn-xoa {
     padding: 7px 12px;
     background: #dc3545;
@@ -76,7 +73,7 @@
     background: #bd2130;
 }
 
-/* TỔNG KẾT ĐƠN HÀNG */
+/* tổng kết đơn hàng */
 .gh-thanhtoan {
     display: flex;
     justify-content: flex-end;
@@ -114,7 +111,6 @@
     color: #888;
 }
 
-/* CÁC NÚT ĐIỀU HƯỚNG */
 .gh-nut {
     display: flex;
     flex-direction: column;
@@ -154,7 +150,7 @@
     background: #8a5a2e;
 }
 
-/* GIỎ HÀNG TRỐNG */
+/* giỏ trống */
 .gh-trong {
     text-align: center;
     padding: 50px 15px;
@@ -178,7 +174,7 @@
     border-radius: 4px;
 }
 
-/* RESPONSIVE */
+/* mobile */
 @media (max-width: 768px) {
     .gh-table {
         font-size: 13px;

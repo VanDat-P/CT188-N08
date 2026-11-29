@@ -7,194 +7,175 @@
 
     <title>Trang web của tôi</title>
 
-    <!-- Favicon -->
     <link rel="icon" href="../images/logo.png">
 
-    <!-- CSS -->
-         <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/hangsuutamkhac.css">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- header -->
     <header>
-           
 
-            <div class="container header-top">
-                <a href="trangchu.html" ><img src="../images/logo.png" height="100px" width="100px"> </a>
-                
-                <div class="header-right">
-                    <div class="account">
-                        <a href="dangnhap.html" class="login">Đăng nhập</a>
-                        <a href="dangky.html" class="register">Đăng ký</a>
-                    </div>
-                    <div class="search">
-                        <input type="text" placeholder="tìm kiếm">
-                        <button type="button"> ⌕</button>
-                        
-                    </div>
+        <div class="container header-top">
+            <a href="trangchu.html"><img src="../images/logo.png" height="100px" width="100px"> </a>
 
-                    <div class="cart">
-                             <a href="giohang.html">
-                                🛒
-                                <span>0</span>
-                            </a>
-                    </div>
-
+            <div class="header-right">
+                <div class="account">
+                    <a href="dangnhap.html" class="login">Đăng nhập</a>
+                    <a href="dangky.html" class="register">Đăng ký</a>
+                </div>
+                <div class="search">
+                    <input type="text" placeholder="tìm kiếm">
+                    <button type="button"> ⌕</button>
 
                 </div>
-             
+
+                <div class="cart">
+                    <a href="giohang.html">
+                        🛒
+                        <span>0</span>
+                    </a>
+                </div>
 
             </div>
-            
 
+        </div>
 
+        <nav>
+            <div class="container">
+                <ul class="menu">
+                    <li>
+                        <a id="danhmuc" href="#">☰ DANH MỤC</a>
+                        <ul>
+                            <li><a href="hangsuutamkhac.html?loai=chuaden">Chùa và đền</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=nhatho">Nhà thờ</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=congtrinh">Công trình nổi tiếng</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=cungdien">Cung điện và lâu đài</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=thanhpho">Thành phố thu nhỏ</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=ditich">Di tích lịch sử</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=phongcanh">Mô hình phong cảnh</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=phukien">Phụ kiện lắp ráp</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=khuyenmai">Hàng khuyến mãi</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=moi">Sản phẩm mới</a></li>
+                        </ul>
 
-            <nav>
+                    </li>
+                    <li><a href="trangchu.html">TRANG CHỦ</a></li>
+                    <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
+                    <li>
+                        <a href="" class="has-dropdown">HÀNG SƯU TẦM KHÁC</a>
+
+                    </li>
+                    <li><a href="camnangdoco.html">CẨM NANG MÔ HÌNH</a></li>
+                    <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                </ul>
+            </div>
+            <div class="breadcrumb-container">
                 <div class="container">
-                    <ul class="menu">
-                        <li>
-                            <a id="danhmuc" href="#">☰ DANH MỤC</a>
-                             <ul>
-                                <li><a href="hangsuutamkhac.html?loai=chuaden">Chùa và đền</a></li>
-<li><a href="hangsuutamkhac.html?loai=nhatho">Nhà thờ</a></li>
-<li><a href="hangsuutamkhac.html?loai=congtrinh">Công trình nổi tiếng</a></li>
-<li><a href="hangsuutamkhac.html?loai=cungdien">Cung điện và lâu đài</a></li>
-<li><a href="hangsuutamkhac.html?loai=thanhpho">Thành phố thu nhỏ</a></li>
-<li><a href="hangsuutamkhac.html?loai=ditich">Di tích lịch sử</a></li>
-<li><a href="hangsuutamkhac.html?loai=phongcanh">Mô hình phong cảnh</a></li>
-<li><a href="hangsuutamkhac.html?loai=phukien">Phụ kiện lắp ráp</a></li>
-<li><a href="hangsuutamkhac.html?loai=khuyenmai">Hàng khuyến mãi</a></li>
-<li><a href="hangsuutamkhac.html?loai=moi">Sản phẩm mới</a></li>
-                            </ul>
-                        
-                        </li>
-                        <li><a href="trangchu.html">TRANG CHỦ</a></li>
-                        <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
-                        <li>
-                            <a href="" class="has-dropdown">HÀNG SƯU TẦM KHÁC</a>
-                           
-                        </li>
-                        <li><a href="camnangdoco.html">CẨM NANG MÔ HÌNH</a></li>
-                        <li><a href="lienhe.html">LIÊN HỆ</a></li>
-                    </ul>
-                </div>
-                <div class="breadcrumb-container">
-                    <div class="container">
-                        <div class="breadcrumb">
-                            <a href="trangchu.html">Trang chủ</a> / <span>HÀNG SƯU TẦM KHÁC</span>
-                        </div>
+                    <div class="breadcrumb">
+                        <a href="trangchu.html">Trang chủ</a> / <span>HÀNG SƯU TẦM KHÁC</span>
                     </div>
                 </div>
-            </nav>
+            </div>
+        </nav>
     </header>
 
+    <main>
+        <div class="container main-layout">
+            <section class="main-content">
+                <div class="content-header">
+                    <h1 class="page-title">Chuyên hàng sưu tầm bộ lắp rắp mô hình kiến trúc/di tích</h1>
 
-
-    <!-- Main -->
-<main>
-    <div class="container main-layout">
-        <section class="main-content">
-            <div class="content-header">
-                <h1 class="page-title">Chuyên hàng sưu tầm bộ lắp rắp mô hình kiến trúc/di tích</h1>
-
-                <!-- <div class="sort-bar">
-                    <label for="sort-select">Sắp xếp:</label>
-                    <select id="sort-select">
-                        <option value="default">Chọn</option>
-                        <option value="desc">Giá giảm dần</option>
-                        <option value="asc">Giá tăng dần</option>
-                    </select>
-                </div> -->
-            </div>
-            <div class="product-list" id="danhSachSanPham">
-
-                <div class="product-card">
-                    <span class="badge">-40%</span>
-                    <a href="chitietsanpham.html?id=9"><img src="../images/Khuê Văn Các.jpg" alt="Khuê Văn Các"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=9">Khuê Văn Các</a></h3>
-                    <p>
-                        <span class="price-new">299.999đ</span>
-                        <span class="price-old">499.999đ</span>
-                    </p>
                 </div>
+                <div class="product-list" id="danhSachSanPham">
 
-                <div class="product-card">
-                    <span class="badge">-26%</span>
-                    <a href="chitietsanpham.html?id=10"><img src="../images/Bà xã.jpg" alt="Thành Phố Barcelona"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=10">Thành Phố Barcelona</a></h3>
-                    <p>
-                        <span class="price-new">199.000đ</span>
-                        <span class="price-old">269.000đ</span>
-                    </p>
+                    <div class="product-card">
+                        <span class="badge">-40%</span>
+                        <a href="chitietsanpham.html?id=9"><img src="../images/Khuê Văn Các.jpg" alt="Khuê Văn Các"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=9">Khuê Văn Các</a></h3>
+                        <p>
+                            <span class="price-new">299.999đ</span>
+                            <span class="price-old">499.999đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge">-26%</span>
+                        <a href="chitietsanpham.html?id=10"><img src="../images/Bà xã.jpg" alt="Thành Phố Barcelona"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=10">Thành Phố Barcelona</a></h3>
+                        <p>
+                            <span class="price-new">199.000đ</span>
+                            <span class="price-old">269.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card sold-out">
+                        <span class="badge-soldout">Tạm hết hàng</span>
+                        <a href="chitietsanpham.html?id=11"><img src="../images/Nhà thờ Đức Bà.jpg" alt="Nhà thờ Đức Bà"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=11">Nhà thờ Đức Bà</a></h3>
+                        <p>
+                            <span class="price-new">399.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card">
+                        <a href="chitietsanpham.html?id=12"><img src="../images/Cầu Tháp London.jpg" alt="Cầu Tháp London"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=12">Cầu Tháp London</a></h3>
+                        <p>
+                            <span class="price-new">419.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge">-50%</span>
+                        <a href="chitietsanpham.html?id=13"><img src="../images/Trùng Khánh.jpg" alt="Kiến Trúc Trùng Khánh"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=13">Kiến Trúc Trùng Khánh</a></h3>
+                        <p>
+                            <span class="price-new">149.000đ</span>
+                            <span class="price-old">299.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card">
+                        <a href="chitietsanpham.html?id=14"><img src="../images/Đấu trường la mã.jpg" alt="Đấu Trường La Mã"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=14">Đấu Trường La Mã</a></h3>
+                        <p>
+                            <span class="price-new">169.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card sold-out">
+                        <span class="badge-soldout">Tạm hết hàng</span>
+                        <a href="chitietsanpham.html?id=15"><img src="../images/Nhà thờ tân định.jpg" alt="Nhà thờ Tân Định"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=15">Nhà thờ Tân Định</a></h3>
+                        <p>
+                            <span class="price-new">599.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge">-20%</span>
+                        <a href="chitietsanpham.html?id=16"><img src="../images/Phu Văn Lâu.jpg" alt="Phu Văn Lâu"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=16">Phu Văn Lâu</a></h3>
+                        <p>
+                            <span class="price-new">119.000đ</span>
+                            <span class="price-old">149.000đ</span>
+                        </p>
+                    </div>
+
+                    <div class="product-card">
+                        <span class="badge">-19%</span>
+                        <a href="chitietsanpham.html?id=17"><img src="../images/Bến Nhà Rồng.jpg" alt="Bến Nhà Rồng"></a>
+                        <h3 class="product-name"><a href="chitietsanpham.html?id=17">Bến Nhà Rồng</a></h3>
+                        <p>
+                            <span class="price-new">299.000đ</span>
+                            <span class="price-old">369.000đ</span>
+                        </p>
+                    </div>
+
                 </div>
-
-                <div class="product-card sold-out">
-                    <span class="badge-soldout">Tạm hết hàng</span>
-                    <a href="chitietsanpham.html?id=11"><img src="../images/Nhà thờ Đức Bà.jpg" alt="Nhà thờ Đức Bà"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=11">Nhà thờ Đức Bà</a></h3>
-                    <p>
-                        <span class="price-new">399.000đ</span>
-                    </p>
-                </div>
-
-                <div class="product-card">
-                    <a href="chitietsanpham.html?id=12"><img src="../images/Cầu Tháp London.jpg" alt="Cầu Tháp London"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=12">Cầu Tháp London</a></h3>
-                    <p>
-                        <span class="price-new">419.000đ</span>
-                    </p>
-                </div>
-
-                <div class="product-card">
-                    <span class="badge">-50%</span>
-                    <a href="chitietsanpham.html?id=13"><img src="../images/Trùng Khánh.jpg" alt="Kiến Trúc Trùng Khánh"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=13">Kiến Trúc Trùng Khánh</a></h3>
-                    <p>
-                        <span class="price-new">149.000đ</span>
-                        <span class="price-old">299.000đ</span>
-                    </p>
-                </div>
-
-                <div class="product-card">
-                    <a href="chitietsanpham.html?id=14"><img src="../images/Đấu trường la mã.jpg" alt="Đấu Trường La Mã"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=14">Đấu Trường La Mã</a></h3>
-                    <p>
-                        <span class="price-new">169.000đ</span>
-                    </p>
-                </div>
-
-                <div class="product-card sold-out">
-                    <span class="badge-soldout">Tạm hết hàng</span>
-                    <a href="chitietsanpham.html?id=15"><img src="../images/Nhà thờ tân định.jpg" alt="Nhà thờ Tân Định"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=15">Nhà thờ Tân Định</a></h3>
-                    <p>
-                        <span class="price-new">599.000đ</span>
-                    </p>
-                </div>
-
-                <div class="product-card">
-                    <span class="badge">-20%</span>
-                    <a href="chitietsanpham.html?id=16"><img src="../images/Phu Văn Lâu.jpg" alt="Phu Văn Lâu"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=16">Phu Văn Lâu</a></h3>
-                    <p>
-                        <span class="price-new">119.000đ</span>
-                        <span class="price-old">149.000đ</span>
-                    </p>
-                </div>
-
-                <div class="product-card">
-                    <span class="badge">-19%</span>
-                    <a href="chitietsanpham.html?id=17"><img src="../images/Bến Nhà Rồng.jpg" alt="Bến Nhà Rồng"></a>
-                    <h3 class="product-name"><a href="chitietsanpham.html?id=17">Bến Nhà Rồng</a></h3>
-                    <p>
-                        <span class="price-new">299.000đ</span>
-                        <span class="price-old">369.000đ</span>
-                    </p>
-                </div>
-
-            </div>
                 <div class="pagination-bar" id="phanTrang">
                     <p class="result-text">Hiển thị 1 - 9 / 14 kết quả</p>
 
@@ -204,43 +185,42 @@
                         <li><a href="hangsuutamkhac2.html">›</a></li>
                         <li><a href="hangsuutamkhac2.html">»</a></li>
                     </ul>
-            </div>
+                </div>
 
-        </section>
+            </section>
 
-               <aside class="sidebar">
-            <div class="sidebar-box">
-                <h3 class="sidebar-title">DANH MỤC</h3>
-                <div class="sidebar-line"><span></span></div>
+            <aside class="sidebar">
+                <div class="sidebar-box">
+                    <h3 class="sidebar-title">DANH MỤC</h3>
+                    <div class="sidebar-line"><span></span></div>
 
-                <ul class="sidebar-list">
-                    <li><a href="hangsuutamkhac.html?loai=vietnam">Kiến trúc Việt Nam</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=thegioi">Kiến trúc Thế Giới</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=chuaden">Chùa và đền</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=nhatho">Nhà thờ</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=congtrinh">Công trình nổi tiếng</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=cungdien">Cung điện và lâu đài</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=thanhpho">Thành phố thu nhỏ</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=ditich">Di tích lịch sử</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=phongcanh">Mô hình phong cảnh</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=phukien">Phụ kiện lắp ráp</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=khuyenmai">Hàng khuyến mãi</a></li>
-                    <li><a href="hangsuutamkhac.html?loai=moi">Sản phẩm mới</a></li>
-                </ul>
-            </div>
-        </aside>
+                    <ul class="sidebar-list">
+                        <li><a href="hangsuutamkhac.html?loai=vietnam">Kiến trúc Việt Nam</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=thegioi">Kiến trúc Thế Giới</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=chuaden">Chùa và đền</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=nhatho">Nhà thờ</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=congtrinh">Công trình nổi tiếng</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=cungdien">Cung điện và lâu đài</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=thanhpho">Thành phố thu nhỏ</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=ditich">Di tích lịch sử</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=phongcanh">Mô hình phong cảnh</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=phukien">Phụ kiện lắp ráp</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=khuyenmai">Hàng khuyến mãi</a></li>
+                        <li><a href="hangsuutamkhac.html?loai=moi">Sản phẩm mới</a></li>
+                    </ul>
+                </div>
+            </aside>
 
-    </div>
-</main>
+        </div>
+    </main>
 
-    <!-- Footer -->
- 
+    <!-- footer -->
+
     <footer>
         <div class="footer-main">
 
-            <!-- Cột 1: Thông tin cửa hàng -->
             <div class="footer-info">
-                <h3>NHÀ ĐỒ CỔ</h3>
+                <h3>GÓC MÔ HÌNH</h3>
                 <p class="footer-slogan">
                     Kênh mua sắm trực tuyến giá tốt hàng đầu Việt Nam.
                 </p>
@@ -250,7 +230,6 @@
                 <p>☎ 0938 558 669</p>
             </div>
 
-            <!-- Cột 2: Chính sách -->
             <div class="footer-policy">
                 <h3>CHÍNH SÁCH</h3>
                 <ul>
@@ -261,10 +240,8 @@
                 </ul>
             </div>
 
-            <!-- Cột 3: Facebook -->
             <div class="footer-facebook">
-                <iframe
-                    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook&tabs&width=295&height=200&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+                <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook&tabs&width=295&height=200&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
                     width="100%"
                     height="200"
                     style="border:none;overflow:hidden"
@@ -274,7 +251,6 @@
                 </iframe>
             </div>
 
-            <!-- Cột 4: Đăng ký nhận tin -->
             <div class="footer-newsletter">
                 <h3>NHẬN TIN KHUYẾN MÃI</h3>
                 <form>
@@ -285,15 +261,11 @@
 
         </div>
 
-        <!-- Bản quyền -->
         <div class="footer-bottom">
             © Bản quyền thuộc về https://ctu.edu.vn - Powered by Nhóm 8
         </div>
     </footer>
 
-
-    <!-- JavaScript -->
-      <script src="../javascript/script.js"></script>
     <script src="../javascript/data.js"></script>
     <script src="../javascript/cart.js"></script>
 </body>

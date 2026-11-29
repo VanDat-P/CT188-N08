@@ -2,6 +2,7 @@
     overflow: hidden;
     margin: 30px 0 50px;
 }
+
 .ct-box img {
     float: left;
     width: 450px;
@@ -11,13 +12,16 @@
 .ct-ten {
     color: #8a5a2e;
     margin-bottom: 15px;
+    font-size: 28px;
 }
+
 .ct-gia {
     color: red;
     font-size: 26px;
     font-weight: bold;
     margin-bottom: 15px;
 }
+
 .ct-gia-cu {
     color: #999;
     font-size: 18px;
@@ -25,6 +29,7 @@
     text-decoration: line-through;
     margin-left: 10px;
 }
+
 .ct-mota {
     line-height: 1.6;
     margin-bottom: 20px;
@@ -39,13 +44,6 @@
     cursor: pointer;
 }
 
-
-
-
-.ct-ten {
-    font-size: 28px;
-}
-
 .ct-box button:hover {
     background: #713217;
 }
@@ -53,6 +51,24 @@
 .ct-het-hang {
     color: red;
     font-weight: bold;
+}
+
+/* giới thiệu công trình, nằm dưới nút thêm vào giỏ */
+.ct-lichsu {
+    overflow: hidden;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.ct-lichsu h3 {
+    color: #8a5a2e;
+    margin-bottom: 10px;
+}
+
+.ct-lichsu p {
+    line-height: 1.6;
+    text-align: justify;
 }
 
 @media (max-width: 768px) {

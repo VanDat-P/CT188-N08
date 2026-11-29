@@ -1,6 +1,4 @@
-
-/* ===== TRANG DANH SÁCH CẨM NANG ===== */
-
+/* danh sách cẩm nang */
 .camnang {
     max-width: 1200px;
     margin: 35px auto 50px;
@@ -82,8 +80,7 @@
     }
 }
 
-
-/* ===== BÀI VIẾT CẨM NANG ===== */
+/* bài viết */
 .noidung {
     width: 100%;
     max-width: 900px;
@@ -165,8 +162,8 @@
 .noidung li a {
     color: #713217;
 }
-/* 
-nút quay lại trang cẩm nang */
+
+/* nút quay lại trang cẩm nang */
 .noidung > a {
     display: inline-block;
     padding: 8px 15px;

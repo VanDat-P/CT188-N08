@@ -5,35 +5,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Đăng nhập - Nhà Đồ Cổ</title>
+    <title>Đăng nhập - Góc Mô Hình</title>
 
-    <!-- Favicon -->
     <link rel="icon" href="../images/logo.png">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/auth.css">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- header -->
     <header>
         <div class="container header-top">
             <a href="trangchu.html"><img src="../images/logo.png" height="100px"></a>
 
             <div class="header-right">
                 <div class="account">
-                        <a href="dangnhap.html" class="login">Đăng nhập</a>
-                        <a href="dangky.html" class="register">Đăng ký</a>
-                    </div>
+                    <a href="dangnhap.html" class="login">Đăng nhập</a>
+                    <a href="dangky.html" class="register">Đăng ký</a>
+                </div>
                 <div class="search">
                     <input type="text" placeholder="tìm kiếm">
                     <button type="button"> ⌕</button>
                 </div>
 
                 <div class="cart">
-                     <a href="giohang.html">
+                    <a href="giohang.html">
                         🛒
                         <span>0</span>
                     </a>
@@ -45,30 +43,30 @@
             <div class="container">
                 <ul class="menu">
                     <li>
-                            <a id="danhmuc" href="#">☰ DANH MỤC</a>
-                             <ul> 
-                                <li><a href="hangsuutamkhac.html?loai=chuaden">Chùa và đền</a></li>
-<li><a href="hangsuutamkhac.html?loai=nhatho">Nhà thờ</a></li>
-<li><a href="hangsuutamkhac.html?loai=congtrinh">Công trình nổi tiếng</a></li>
-<li><a href="hangsuutamkhac.html?loai=cungdien">Cung điện và lâu đài</a></li>
-<li><a href="hangsuutamkhac.html?loai=thanhpho">Thành phố thu nhỏ</a></li>
-<li><a href="hangsuutamkhac.html?loai=ditich">Di tích lịch sử</a></li>
-<li><a href="hangsuutamkhac.html?loai=phongcanh">Mô hình phong cảnh</a></li>
-<li><a href="hangsuutamkhac.html?loai=phukien">Phụ kiện lắp ráp</a></li>
-<li><a href="hangsuutamkhac.html?loai=khuyenmai">Hàng khuyến mãi</a></li>
-<li><a href="hangsuutamkhac.html?loai=moi">Sản phẩm mới</a></li>
-                            </ul>
-                        
+                        <a id="danhmuc" href="#">☰ DANH MỤC</a>
+                        <ul>
+                            <li><a href="hangsuutamkhac.html?loai=chuaden">Chùa và đền</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=nhatho">Nhà thờ</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=congtrinh">Công trình nổi tiếng</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=cungdien">Cung điện và lâu đài</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=thanhpho">Thành phố thu nhỏ</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=ditich">Di tích lịch sử</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=phongcanh">Mô hình phong cảnh</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=phukien">Phụ kiện lắp ráp</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=khuyenmai">Hàng khuyến mãi</a></li>
+                            <li><a href="hangsuutamkhac.html?loai=moi">Sản phẩm mới</a></li>
+                        </ul>
+
                     </li>
                     <li><a href="trangchu.html">TRANG CHỦ</a></li>
                     <li><a href="gioithieu.html">GIỚI THIỆU</a></li>
                     <li>
-                            <a href="hangsuutamkhac.html" class="has-dropdown">HÀNG SƯU TẦM KHÁC</a>
-                            <ul class="submenu">
-                               <li><a href="hangsuutamkhacvietnam.html">Việt Nam</a></li>
-                                <li><a href="hangsuutamkhacthegioi.html">Thế Giới</a></li>
-                            </ul>
-                        </li>
+                        <a href="hangsuutamkhac.html" class="has-dropdown">HÀNG SƯU TẦM KHÁC</a>
+                        <ul class="submenu">
+                            <li><a href="hangsuutamkhacvietnam.html">Việt Nam</a></li>
+                            <li><a href="hangsuutamkhacthegioi.html">Thế Giới</a></li>
+                        </ul>
+                    </li>
                     <li><a href="camnangdoco.html">CẨM NANG MÔ HÌNH</a></li>
                     <li><a href="lienhe.html">LIÊN HỆ</a></li>
                 </ul>
@@ -83,25 +81,24 @@
         </nav>
     </header>
 
-    <!-- Main -->
     <main>
         <div class="container auth-page">
             <div class="auth-card">
                 <h1>Đăng nhập</h1>
                 <p class="auth-sub">Đăng nhập để theo dõi đơn hàng và mua sắm nhanh hơn.</p>
 
-                <div class="auth-message" id="login-message" role="status"></div>
+                <div class="auth-message" id="login-message"></div>
 
                 <form id="login-form" novalidate>
                     <div class="auth-field">
                         <label for="login-email">Email hoặc số điện thoại</label>
-                        <input type="text" id="login-email" name="email" autocomplete="username" placeholder="Nhập email hoặc số điện thoại" required>
+                        <input type="text" id="login-email" name="email" placeholder="Nhập email hoặc số điện thoại" required>
                         <span class="auth-error">Vui lòng nhập email hoặc số điện thoại.</span>
                     </div>
 
                     <div class="auth-field">
                         <label for="login-password">Mật khẩu</label>
-                        <input type="password" id="login-password" name="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required>
+                        <input type="password" id="login-password" name="password" placeholder="Nhập mật khẩu" required>
                         <span class="auth-error">Vui lòng nhập mật khẩu.</span>
                     </div>
 
@@ -118,13 +115,12 @@
         </div>
     </main>
 
-    <!-- Footer -->
+    <!-- footer -->
     <footer>
         <div class="footer-main">
 
-            <!-- Cột 1: Thông tin cửa hàng -->
             <div class="footer-info">
-                <h3>NHÀ ĐỒ CỔ</h3>
+                <h3>GÓC MÔ HÌNH</h3>
                 <p class="footer-slogan">
                     Kênh mua sắm trực tuyến giá tốt hàng đầu Việt Nam.
                 </p>
@@ -134,7 +130,6 @@
                 <p>☎ 0938 558 669</p>
             </div>
 
-            <!-- Cột 2: Chính sách -->
             <div class="footer-policy">
                 <h3>CHÍNH SÁCH</h3>
                 <ul>
@@ -145,10 +140,8 @@
                 </ul>
             </div>
 
-            <!-- Cột 3: Facebook -->
             <div class="footer-facebook">
-                <iframe
-                    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook&tabs&width=295&height=200&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+                <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook&tabs&width=295&height=200&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
                     width="100%"
                     height="200"
                     style="border:none;overflow:hidden"
@@ -158,7 +151,6 @@
                 </iframe>
             </div>
 
-            <!-- Cột 4: Đăng ký nhận tin -->
             <div class="footer-newsletter">
                 <h3>NHẬN TIN KHUYẾN MÃI</h3>
                 <form>
@@ -169,12 +161,10 @@
 
         </div>
 
-        <!-- Bản quyền -->
         <div class="footer-bottom">
             © Bản quyền thuộc về https://ctu.edu.vn - Powered by Nhóm 8
         </div>
     </footer>
-     <script src="../javascript/script.js"></script>
     <script src="../javascript/data.js"></script>
     <script src="../javascript/cart.js"></script>
 

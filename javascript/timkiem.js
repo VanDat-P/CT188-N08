@@ -1,8 +1,8 @@
-// Lấy từ khóa tìm kiếm từ URL
+// từ khóa lấy trên url: timkiem.html?q=...
 var params = new URLSearchParams(window.location.search);
 var q = params.get("q") || "";
 
-// Hàm bỏ dấu tiếng Việt
+// bỏ dấu để gõ không dấu vẫn tìm được
 function boDau(s) {
     return s.toLowerCase()
         .normalize("NFD")
@@ -10,12 +10,10 @@ function boDau(s) {
         .replace(/đ/g, "d");
 }
 
-// Lấy sản phẩm có tên phù hợp
 var kq = dsSanPham.filter(function (sp) {
     return boDau(sp.ten).includes(boDau(q));
 });
 
-// Hiển thị kết quả
 var html = "<h2>Tìm thấy " + kq.length + " sản phẩm cho \"" + q + "\"</h2>";
 
 if (kq.length == 0) {

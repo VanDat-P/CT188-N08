@@ -1,4 +1,3 @@
-
 function veGio() {
     var gio = docGio();
     var khung = document.getElementById("gioHang");
@@ -30,6 +29,7 @@ function veGio() {
     gio.forEach(function (x) {
         var sp = layTheoId(x.id);
         var tien = sp.gia * x.sl;
+        var giam = x.sl > 1 ? x.sl - 1 : 1; // bấm "-" không xuống dưới 1
         tong += tien;
 
         html += `
@@ -43,7 +43,7 @@ function veGio() {
 
                 <td>
                     <div class="gh-soluong">
-                        <button onclick="doiSoLuong(${x.id}, ${Math.max(1, x.sl - 1)}); veGio()">-</button>
+                        <button onclick="doiSoLuong(${x.id}, ${giam}); veGio()">-</button>
 
                         <input type="number" min="1" value="${x.sl}"
                             onchange="doiSoLuong(${x.id}, this.value); veGio()">
@@ -108,4 +108,3 @@ function veGio() {
 }
 
 veGio();
-
