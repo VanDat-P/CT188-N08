@@ -15,6 +15,169 @@
     margin: 10px auto 0;
 }
 
+/* banner: mỗi slide gồm chữ bên trái + ảnh sản phẩm bên phải */
+.banner {
+    position: relative;
+    width: 90%;
+    margin: 20px auto 0;
+}
+
+.banner-slides {
+    position: relative;
+    aspect-ratio: 5 / 2; /* khung cố định nên slide nào cũng cùng kích thước */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* các slide chồng lên nhau, slide nào active thì hiện dần lên */
+.banner-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.8s ease, visibility 0.8s;
+}
+
+.banner-slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.banner-text {
+    width: 45%;
+    padding: 30px 40px 30px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    background: linear-gradient(135deg, #5c3821, #8a5a2b);
+}
+
+.banner-nhan {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #e3ad7e;
+}
+
+.banner-text h2 {
+    font-size: 36px;
+    margin: 10px 0 12px;
+}
+
+.banner-loi {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #f5e6d8;
+}
+
+.banner-gia {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffd9a8;
+    margin: 18px 0;
+}
+
+.banner-gia-cu {
+    margin-left: 12px;
+    font-size: 16px;
+    font-weight: normal;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.banner-text a {
+    padding: 12px 28px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #5c3821;
+    background-color: #dfab80;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.banner-text a:hover {
+    background-color: white;
+}
+
+.banner-slide img {
+    width: 55%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner button {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    margin-top: -22px;
+    font-size: 28px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.4);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.banner button:hover {
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.banner button:first-of-type {
+    left: 15px;
+}
+
+.banner button:last-of-type {
+    right: 15px;
+}
+
+@media (max-width: 768px) {
+    .banner-slides {
+        aspect-ratio: auto;
+        height: 440px;
+    }
+
+    .banner-slide {
+        flex-direction: column-reverse;
+    }
+
+    .banner-slide img {
+        width: 100%;
+        height: 55%;
+    }
+
+    .banner-text {
+        width: 100%;
+        height: 45%;
+        padding: 15px 25px;
+    }
+
+    .banner-text h2 {
+        font-size: 24px;
+        margin: 6px 0;
+    }
+
+    .banner-gia {
+        font-size: 20px;
+        margin: 8px 0 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .banner-loi {
+        display: none;
+    }
+}
+
 /* sản phẩm nổi bật */
 .product-grid {
     display: grid;

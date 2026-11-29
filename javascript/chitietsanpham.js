@@ -28,8 +28,13 @@ if (!sp) {
     }
 
     html += "<div class='ct-lichsu'>";
-    html += "<h3>Giới thiệu công trình</h3>";
+    html += "<h3>Thông tin mặt hàng</h3>";
+    html += "<h4>Lịch sử hình thành</h4>";
     html += "<p>" + sp.lichSu + "</p>";
+    html += "<h4>Đặc điểm kiến trúc</h4>";
+    html += "<p>" + sp.kienTruc + "</p>";
+    html += "<h4>Giá trị và ý nghĩa</h4>";
+    html += "<p>" + sp.giaTri + "</p>";
     html += "</div>";
 
     html += "</div>";
