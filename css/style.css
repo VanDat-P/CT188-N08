@@ -620,3 +620,29 @@ footer {
         gap: 15px;
     }
 }
+
+/* mục menu của trang đang xem: nền đậm hơn */
+.menu > li.active {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    margin: 0 -10px;
+    background-color: #d6d6d6;
+}
+
+@media (max-width: 768px) {
+    .menu > li.active {
+        height: auto;
+        display: block;
+        margin: 0;
+        padding: 12px 15px;
+        background-color: #d6d6d6;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu > li.active {
+        padding: 12px;
+    }
+}

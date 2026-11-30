@@ -131,6 +131,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var badge = "";
     var giaCu = "";
     if (!s.conHang) badge = '<span class="badge-soldout">Tạm hết hàng</span>';
+    if (s.conHang && s.giaCu > 0) badge = '<span class="badge">-' + Math.round((1 - s.gia / s.giaCu) * 100) + '%</span>';
     if (s.giaCu > 0) giaCu = '<span class="price-old">' + dinhDangGia(s.giaCu) + '</span>';
 
     html += '<div class="product-card' + (s.conHang ? '' : ' sold-out') + '">'
