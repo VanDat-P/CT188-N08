@@ -262,10 +262,65 @@
     object-fit: cover;
     border-radius: 4px;
 }
-
 @media (max-width: 768px) {
     .product-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    html, body {
+        overflow-x: hidden;
+    }
+
+    .header-top {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .header-right {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .account {
+        display: flex;
+        gap: 8px;
+    }
+
+    .account a {
+        padding: 6px 12px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    .search {
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .search input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .logo-box img {
+        height: 70px;
+    }
+
+        header {
+        height: auto;
+    }
+
+    .header-top {
+        height: auto;
+        padding-bottom: 15px;
+    }
+
+    nav {
+        position: relative;
+        clear: both;
     }
 }
 

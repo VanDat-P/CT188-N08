@@ -646,3 +646,39 @@ footer {
         padding: 12px;
     }
 }
+/* responsive: dropdown DANH MỤC trên điện thoại */
+@media (max-width: 768px) {
+    .menu > li:first-child {
+        display: block;
+    }
+
+    .menu > li:first-child > a {
+        display: block;
+        width: 100%;
+    }
+
+    .menu > li:first-child > ul {
+        position: static;
+        width: calc(100% + 30px);
+        margin: 12px -15px -12px;
+        max-height: 60vh;
+        overflow-y: auto;
+        border-top: 1px solid #ddd;
+    }
+
+    .menu > li:first-child > ul > li {
+        height: 44px;
+    }
+
+    .menu > li:first-child > ul > li a {
+        font-size: 14px;
+        line-height: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu > li:first-child > ul {
+        width: calc(100% + 24px);
+        margin: 12px -12px -12px;
+    }
+}

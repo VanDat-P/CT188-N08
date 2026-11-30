@@ -135,7 +135,6 @@
     color: white;
 }
 
-/* Responsive (chuyển từ style.css sang đây để không bị rule phía trên đè) */
 @media (max-width: 768px) {
     .product-card {
         width: 100%;
@@ -188,4 +187,32 @@
 .tk-gia {
     color: red;
     font-weight: bold;
+}
+
+
+
+@media (max-width: 768px) {
+    .main-layout {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-content,
+    .sidebar {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .page-title {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 576px) {
+    .product-card.sold-out .badge-soldout {
+        white-space: nowrap;
+        padding: 4px 8px;
+        font-size: 11px;
+        letter-spacing: 0;
+    }
 }
